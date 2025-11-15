@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Pieces of Data</title>
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for aesthetics */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f9;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <!-- Main Container -->
+    <div class="w-full max-w-4xl p-6 bg-white shadow-xl rounded-xl">
+        <h1 class="text-3xl font-bold text-gray-800 mb-8 text-center border-b pb-4">Key Information Dashboard</h1>
+
+        <!-- Grid for the two pieces of information (responsive layout) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <!-- Information Piece 1: Current Project -->
+            <div class="bg-indigo-50 border-l-4 border-indigo-500 p-6 rounded-lg shadow-md transition duration-300 hover:shadow-lg">
+                <p class="text-sm font-semibold text-indigo-600 uppercase tracking-wider mb-2">Data Point 1</p>
+                <h2 class="text-2xl font-extrabold text-gray-900 mb-2">Project Name</h2>
+                <p class="text-lg text-gray-600">
+                    The current focus of our development efforts is the **Gemini Immersive Canvas** platform.
+                </p>
+            </div>
+
+            <!-- Information Piece 2: Status -->
+            <div class="bg-green-50 border-l-4 border-green-500 p-6 rounded-lg shadow-md transition duration-300 hover:shadow-lg">
+                <p class="text-sm font-semibold text-green-600 uppercase tracking-wider mb-2">Data Point 2</p>
+                <h2 class="text-2xl font-extrabold text-gray-900 mb-2">System Status</h2>
+                <p class="text-lg text-gray-600">
+                    All core systems are currently **Operational** and running at peak performance.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Footer Note -->
+        <p class="mt-8 text-center text-sm text-gray-500">
+            This simple display is fully responsive and uses Tailwind CSS for styling.
+        </p>
+    </div>
+
+</body>
+</html>
